@@ -1,0 +1,56 @@
+{
+ "sku": "CAIN-A75-001",
+ "product": "Long-Run Engineering Attestation",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIVE",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "attestation: 47e16507112fd74ed7b32e650d97f2601ec3f0280acdba99be58ebe6f453e806\nverdict:     VERIFIED_RUN\nsignature:   PASS\n\nPASS  0 failures\n"
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "5a2193db6526a52f7e4d6cadab11fc69605b7c61f035eaf9c88be80fa6553e39",
+   "bytes": 23111
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "43c40ac9d1185af448dbf9118dbee36327e5e353e3dfc2b464de6566d763779c",
+   "bytes": 748
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "69eba443b19902929665540462938c8c6520f5cc8cce938bbe85a366b11ef946",
+   "bytes": 1282
+  },
+  {
+   "file": "sample/signed-sample/attestation.json",
+   "sha256": "201b6deb1fcd2b158ed87d90131fba14d2f918e390cb7ff7352b4146aaa6ca2a",
+   "bytes": 16131
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "042c9a6eee51e511e1654f0704218fa01e46cf8f495d54b5f4806b91efd6a82b",
+   "bytes": 825
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "d2424f4b3fa58ea0b295d5caaba474c059e21d74fe5630bcccd82677b990c244",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "376accab60d08c9415db8ca1d2e68a654a755334fef9cf6246f13c43f39a1cd4",
+   "bytes": 2943
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "07572dc0add3cd199299931df0fad49ab87d4d6ef5e1bdad70f740b8bf9b2cf4",
+   "bytes": 16126
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py"
+}
